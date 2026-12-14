@@ -23,17 +23,17 @@ The XX model is special because it maps to a free-fermionic system under the Jor
 
 The chain Hamiltonian is
 
-\[
+$$
 H = \frac{1}{2}\sum_{n=1}^{N} B_n Z_n
   + \frac{1}{2}\sum_{n=1}^{N-1} J_n
     (X_n X_{n+1} + Y_n Y_{n+1}),
-\]
+$$
 
 with zero local fields and engineered couplings
 
-\[
+$$
 B_n = 0, \qquad J_n = \sqrt{n(N-n)}.
-\]
+$$
 
 For this coupling profile, an excitation is mirrored across the chain at `t₀ = π/2`; evolution for `T_rev = π` produces a full revival in the ideal model. The numerical implementation uses `N = 15` and zero-based site indices `m = 0, …, 14`.
 
@@ -48,11 +48,11 @@ The encoded state is evolved under the XX Hamiltonian, with noise applied during
 
 The main performance measure is the fixed-reference singlet fraction
 
-\[
-f = \langle \Psi^- |\rho_{AB}|\Psi^-\rangle,
+$$
+f = \langle \Psi^- \vert \rho_{AB} \vert \Psi^- \rangle,
 \qquad
-|\Psi^-\rangle = \frac{|01\rangle-|10\rangle}{\sqrt{2}}.
-\]
+\lvert \Psi^- \rangle = \frac{\lvert 01 \rangle - \lvert 10 \rangle}{\sqrt{2}}.
+$$
 
 The value `f = 1/2` is the uncompensated classical teleportation threshold. Entanglement negativity `N` is also computed: it distinguishes actual loss of entanglement from a deterministic logical Pauli rotation that changes the Bell-state reference frame while leaving the pair entangled.
 
@@ -60,10 +60,10 @@ The value `f = 1/2` is the uncompensated classical teleportation threshold. Enta
 
 The 15 physical spins are divided into three 5-qubit blocks, `B₀`, `B₁`, and `B₂`. Each block is prepared in one of the GHZ states
 
-\[
-|GHZ^{\pm}\rangle =
-\frac{|00000\rangle \pm |11111\rangle}{\sqrt{2}},
-\]
+$$
+\lvert GHZ^{\pm} \rangle =
+\frac{\lvert 00000 \rangle \pm \lvert 11111 \rangle}{\sqrt{2}},
+$$
 
 and the three blocks form the logical basis of the asymmetric CSS code.
 
@@ -97,9 +97,9 @@ This avoids direct storage and integration of the full `2¹⁵ × 2¹⁵` densit
 
 For every syndrome branch, the decoder obtains the logical amplitudes of the two encoded basis states. The branch amplitudes are collected into a `4 × 16,384` matrix `Φ`, and the decoded two-qubit state is constructed as
 
-\[
+$$
 \rho_{AB} = \Phi\Phi^{\dagger}.
-\]
+$$
 
 The singlet fraction and negativity are then evaluated directly from `ρ_AB`.
 
@@ -107,9 +107,9 @@ The singlet fraction and negativity are then evaluated directly from `ρ_AB`.
 
 The baseline uses the same 15-site engineered XX chain and revival time, but sends one half of the Bell singlet as a single excitation at site 0 while the other 14 chain spins start in `|0⟩`. Its singlet fraction is evaluated from the final amplitude `v₀` at the receiving/reference site:
 
-\[
-f_{\mathrm{unenc}} = \frac{|1+v_0|^2}{4}.
-\]
+$$
+f_{\mathrm{unenc}} = \frac{\lvert 1+v_0 \rvert^2}{4}.
+$$
 
 ## 5. Experiments and reproducibility parameters
 
