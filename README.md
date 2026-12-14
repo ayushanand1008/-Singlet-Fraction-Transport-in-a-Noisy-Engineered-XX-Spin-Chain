@@ -1,0 +1,1 @@
+# -Singlet-Fraction-Transport-in-a-Noisy-Engineered-XX-Spin-Chain
