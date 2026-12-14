@@ -24,9 +24,7 @@ The XX model is special because it maps to a free-fermionic system under the Jor
 The chain Hamiltonian is
 
 $$
-H = \frac{1}{2}\sum_{n=1}^{N} B_n Z_n
-  + \frac{1}{2}\sum_{n=1}^{N-1} J_n
-    (X_n X_{n+1} + Y_n Y_{n+1}),
+H = \frac{1}{2}\sum_{n=1}^{N} B_n Z_n + \frac{1}{2}\sum_{n=1}^{N-1} J_n (X_n X_{n+1} + Y_n Y_{n+1}),
 $$
 
 with zero local fields and engineered couplings
@@ -49,9 +47,7 @@ The encoded state is evolved under the XX Hamiltonian, with noise applied during
 The main performance measure is the fixed-reference singlet fraction
 
 $$
-f = \langle \Psi^- \vert \rho_{AB} \vert \Psi^- \rangle,
-\qquad
-\lvert \Psi^- \rangle = \frac{\lvert 01 \rangle - \lvert 10 \rangle}{\sqrt{2}}.
+f = \langle \Psi^- \vert \rho_{AB} \vert \Psi^- \rangle, \qquad \lvert \Psi^- \rangle = \frac{\lvert 01 \rangle - \lvert 10 \rangle}{\sqrt{2}}.
 $$
 
 The value `f = 1/2` is the uncompensated classical teleportation threshold. Entanglement negativity `N` is also computed: it distinguishes actual loss of entanglement from a deterministic logical Pauli rotation that changes the Bell-state reference frame while leaving the pair entangled.
@@ -61,8 +57,7 @@ The value `f = 1/2` is the uncompensated classical teleportation threshold. Enta
 The 15 physical spins are divided into three 5-qubit blocks, `B₀`, `B₁`, and `B₂`. Each block is prepared in one of the GHZ states
 
 $$
-\lvert GHZ^{\pm} \rangle =
-\frac{\lvert 00000 \rangle \pm \lvert 11111 \rangle}{\sqrt{2}},
+\lvert GHZ^{\pm} \rangle = \frac{\lvert 00000 \rangle \pm \lvert 11111 \rangle}{\sqrt{2}},
 $$
 
 and the three blocks form the logical basis of the asymmetric CSS code.
@@ -192,3 +187,4 @@ For reproducible comparisons, retain the experiment parameters and random seeds 
 **Supervisor:** Dr. Sunil Kumar Mishra, Associate Professor  
 **Department:** Department of Physics, IIT (BHU), Varanasi  
 **Project report date:** November 21, 2026
+````[cite: 1, 2]
